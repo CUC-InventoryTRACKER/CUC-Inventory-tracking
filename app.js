@@ -9,7 +9,7 @@
 const state = { events: [], inventory: [], assignments: [] };
 const $ = (id) => document.getElementById(id);
 
-const API_URL = "https://script.google.com/macros/s/AKfycbznXk-uGrT89QYSqQPKuRRSRGx1F18_ThlhH70fYBdcAKBEJ0EeB4mmBY5Hi0x-5xZmyQ/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbx5GyKq-X6d7WLUchNPwexrk5MMR3nz2TQMVQJgigzEVwpWmgktI0q2lCj5KpUo608N/exec";
 
 let calendarStartDate = getSunday(new Date());
 const DAYS_TO_SHOW = 14;
